@@ -1,4 +1,16 @@
-2026-11-13, Version 10.0.5
+2026-12-12, Version 10.0.6
+==========================
+
+ * chore(deps): update dependency strong-soap to v6.0.6 (#329) (renovate[bot])
+
+ * chore(deps): update dependency loopback-datasource-juggler to v7.0.6 (#328) (renovate[bot])
+
+ * chore(deps): update commitlint monorepo to v21.3.0 (#327) (renovate[bot])
+
+ * chore(deps): update dependency postman-request to v2.88.1-postman.53 (#326) (renovate[bot])
+
+
+2026-11-12, Version 10.0.5
 ==========================
 
  * chore(deps): update dependency strong-soap to v6.0.5 (#325) (renovate[bot])
